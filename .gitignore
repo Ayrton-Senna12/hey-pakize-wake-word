@@ -1,0 +1,29 @@
+# Ses veri seti (çok büyük, gizlilik)
+26_DL_First_Proj_Hey_Pakize/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Log dosyaları
+*.log
+
+# Geçici / debug scriptleri
+diagnose*.py
+diagnose*.log
+run_debug.py
+test_mic.py
+yeni_ekle.py
+debug*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
